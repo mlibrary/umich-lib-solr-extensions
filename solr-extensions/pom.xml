@@ -6,19 +6,19 @@
 
     <parent>
         <groupId>edu.umich.lib</groupId>
-        <artifactId>umich-lib-solr-extensions</artifactId>
+        <artifactId>umich-lib-solr-extensions-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>solr-extensions</artifactId>
-    <name>solr-extensions</name>
+    <artifactId>umich-lib-solr-extensions</artifactId>
+    <name>umich-lib-solr-extensions</name>
     <description>Solr/Lucene plugin JARs: token filters, field types, and SPI registrations.</description>
 
     <dependencies>
         <!-- Internal: pure normalizer logic -->
         <dependency>
             <groupId>edu.umich.lib</groupId>
-            <artifactId>normalize</artifactId>
+            <artifactId>umich-lib-librarynumber-normalize</artifactId>
             <version>${project.version}</version>
         </dependency>
 

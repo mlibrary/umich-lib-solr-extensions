@@ -5,10 +5,10 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>edu.umich.lib</groupId>
-    <artifactId>umich-lib-solr-extensions</artifactId>
+    <artifactId>umich-lib-solr-extensions-parent</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
-    <name>umich-lib-solr-extensions</name>
+    <name>umich-lib-solr-extensions-parent</name>
     <description>UMich Solr extensions: anchored search filters, analyzed string field type, ISBN/LCCN normalizers</description>
     <url>https://github.com/mlibrary/umich-lib-solr-extensions</url>
 

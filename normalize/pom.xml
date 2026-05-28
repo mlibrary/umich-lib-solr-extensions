@@ -6,12 +6,12 @@
 
     <parent>
         <groupId>edu.umich.lib</groupId>
-        <artifactId>umich-lib-solr-extensions</artifactId>
+        <artifactId>umich-lib-solr-extensions-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>normalize</artifactId>
-    <name>normalize</name>
+    <artifactId>umich-lib-librarynumber-normalize</artifactId>
+    <name>umich-lib-librarynumber-normalize</name>
     <description>Pure-Java normalizers for call numbers, ISBNs, and LCCNs. No Solr/Lucene dependency.</description>
 
     <dependencies>
